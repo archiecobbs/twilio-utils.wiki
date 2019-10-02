@@ -1,4 +1,3 @@
-
 ```
 SMSLEN(1)                            BSD General Commands Manual                           SMSLEN(1)
 
@@ -48,7 +47,7 @@ EXIT STATUS
      Possible errors include an invalid byte sequence in the input.
 
 SEE ALSO
-     twimsg(1), twilog(1).
+     twimsg(1), twiping(1), twilog(1).
 
      Adventures in Unicode SMS, http://www.twilio.com/engineering/2012/11/08/adventures-in-unicode-
      sms.
@@ -56,7 +55,7 @@ SEE ALSO
      Wikipedia: GSM 03.38, http://en.wikipedia.org/wiki/GSM_03.38.
 
 AUTHOR
-     Archie L. Cobbs <archie@dellroad.org>
+     Archie L. Cobbs <archie.cobbs@gmail.com>
 
 BSD                                         May 17, 2013                                         BSD
 ```

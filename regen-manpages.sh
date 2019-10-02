@@ -8,7 +8,7 @@ fi
 
 SRCDIR="../twilio-utils"
 
-for MANPAGE in twimsg smslen twilog; do
+for MANPAGE in twimsg twiping smslen twilog; do
 
     if [ ! -f "${SRCDIR}"/"${MANPAGE}".1 ]; then
         echo ""${SRCDIR}"/${MANPAGE}.1 not found" 1>&2

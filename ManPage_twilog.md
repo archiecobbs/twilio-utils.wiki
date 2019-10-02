@@ -1,4 +1,3 @@
-
 ```
 TWILOG(1)                            BSD General Commands Manual                           TWILOG(1)
 
@@ -48,10 +47,10 @@ BUGS
      most recent 1000 will be logged.
 
 SEE ALSO
-     cron(8), logger(1), twimsg(1), smslen(1).
+     cron(8), logger(1), twimsg(1), twiping(1), smslen(1).
 
 AUTHOR
-     Archie L. Cobbs <archie@dellroad.org>
+     Archie L. Cobbs <archie.cobbs@gmail.com>
 
 BSD                                         May 17, 2013                                         BSD
 ```

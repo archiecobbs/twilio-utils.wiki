@@ -1,4 +1,3 @@
-
 ```
 TWIMSG(1)                            BSD General Commands Manual                           TWIMSG(1)
 
@@ -6,15 +5,19 @@ NAME
      twimsg -- Send outgoing SMS message via the Twilio REST API
 
 SYNOPSIS
-     twimsg [-c config] [-C curlflag] [-e encoding] [-F number] [-f file] [-m URL] [-t limit] number
+     twimsg [-c config-file] [-C curl-flag] [-e encoding] [-F from-number] [-f file] [-m URL]
+            [-t limit] [-u account-sid] [-p auth-token] [-P] dest-number
 
 DESCRIPTION
      twimsg attempts to transmit a single outoing SMS message using the Twilio REST API to the spec-
      ified number.  The message content is read from standard input, or the specified file if the -f
      flag is used.
 
+     Phone numbers must be specified in E.164 format, i.e., with a leading plus sign and followed by
+     the country code, or as a 5 or 6 digit short code.
+
      The input is automatically truncated at the point at which it would exceed limit encoded bytes
-     (default 140).
+     (default 3200).
 
 OPTIONS
      -c      Specify the configuration file.
@@ -40,22 +43,33 @@ OPTIONS
      -m      Send an MMS message using the image found at the specified URL.  This flag may be
              repeated to send multiple images.
 
-     -t      Truncate the message when it would exceed limit bytes.  The default is 140, which keeps
-             it within a single SMS message.
+     -p      Specify authentication token, overriding AUTH_TOKEN from the configuration file, if
+             any.
 
-             Note Twilio supports automatic outgoing message concatenation; to take advantage of
-             this feature, use -t 3200 instead.
+     -P      Read authentication token from the terminal.
+
+     -t      Truncate the message when it would exceed limit bytes.
+
+             Because Twilio supports automatic outgoing message concatenation, the default for limit
+             is 3200.  However, not all carriers support message concatenation.  Specify a value of
+             -t 140 to ensure the message fits within a single SMS message chunk.
+
+     -u      Specify Account SID, overriding ACCOUNT_SID from the configuration file, if any.
 
 EXIT STATUS
      twimsg exits zero normally, or 1 if an error occurs.
 
      Errors returned from the Twilio REST API are reported to standard error.
 
+BUGS
+     The Twilio API is unable to communicate with other short codes, whether managed by Twilio or
+     not.
+
 SEE ALSO
-     curl(1), smslen(1), twilog(1).
+     curl(1), smslen(1), twiping(1), twilog(1).
 
 AUTHOR
-     Archie L. Cobbs <archie@dellroad.org>
+     Archie L. Cobbs <archie.cobbs@gmail.com>
 
-BSD                                         May 17, 2013                                         BSD
+BSD                                          Oct 2, 2019                                         BSD
 ```
