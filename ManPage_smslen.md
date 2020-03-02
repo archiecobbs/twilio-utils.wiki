@@ -47,7 +47,7 @@ EXIT STATUS
      Possible errors include an invalid byte sequence in the input.
 
 SEE ALSO
-     twimsg(1), twiping(1), twilog(1).
+     twimsg(1), twils(1), twirm(1), twiping(1), twilog(1).
 
      Adventures in Unicode SMS, http://www.twilio.com/engineering/2012/11/08/adventures-in-unicode-
      sms.

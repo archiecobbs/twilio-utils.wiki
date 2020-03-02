@@ -64,7 +64,7 @@ BUGS
      not.
 
 SEE ALSO
-     curl(1), smslen(1), twimsg(1), twilog(1).
+     curl(1), smslen(1), twimsg(1), twils(1), twirm(1), twilog(1).
 
 AUTHOR
      Archie L. Cobbs <archie.cobbs@gmail.com>

@@ -47,7 +47,7 @@ BUGS
      most recent 1000 will be logged.
 
 SEE ALSO
-     cron(8), logger(1), twimsg(1), twiping(1), smslen(1).
+     cron(8), logger(1), twimsg(1), twils(1), twirm(1), twiping(1), smslen(1).
 
 AUTHOR
      Archie L. Cobbs <archie.cobbs@gmail.com>

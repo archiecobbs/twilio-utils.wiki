@@ -6,7 +6,7 @@ NAME
 
 SYNOPSIS
      twimsg [-c config-file] [-C curl-flag] [-e encoding] [-F from-number] [-f file] [-m URL]
-            [-t limit] [-u account-sid] [-p auth-token] [-P] dest-number
+            [-t limit] [-u account-sid] [-p auth-token] [-P] [-S] [-v] dest-number
 
 DESCRIPTION
      twimsg attempts to transmit a single outoing SMS message using the Twilio REST API to the spec-
@@ -54,7 +54,12 @@ OPTIONS
              is 3200.  However, not all carriers support message concatenation.  Specify a value of
              -t 140 to ensure the message fits within a single SMS message chunk.
 
+     -S      If successful, print the SMS message ID, which has the form
+             SM0123456789abcdef0123456789abcdef, to standard output.
+
      -u      Specify Account SID, overriding ACCOUNT_SID from the configuration file, if any.
+
+     -v      Verbose mode.  Shows more information about what's happening.
 
 EXIT STATUS
      twimsg exits zero normally, or 1 if an error occurs.
@@ -66,7 +71,7 @@ BUGS
      not.
 
 SEE ALSO
-     curl(1), smslen(1), twiping(1), twilog(1).
+     curl(1), smslen(1), twils(1), twirm(1), twiping(1), twilog(1).
 
 AUTHOR
      Archie L. Cobbs <archie.cobbs@gmail.com>
