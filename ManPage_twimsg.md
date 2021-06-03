@@ -14,7 +14,8 @@ DESCRIPTION
      flag is used.
 
      Phone numbers must be specified in E.164 format, i.e., with a leading plus sign and followed by
-     the country code, or as a 5 or 6 digit short code.
+     the country code, or else as a 5 or 6 digit short code.  As a special case, valid North Ameri-
+     can (NANP) phone numbers may omit the leading +1 and contain extra characters.
 
      The input is automatically truncated at the point at which it would exceed limit encoded bytes
      (default 3200).

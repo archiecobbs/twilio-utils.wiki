@@ -5,15 +5,17 @@ NAME
      twils -- List Twilio SMS message resources
 
 SYNOPSIS
-     twils [-c config-file] [-C curl-flag] [--from number] [--to number] [--minDate date]
-           [--maxDate date] [--limit num] [--pageSize size] [--raw] [-u account-sid] [-p auth-token]
-           [-P]
+     twils [-c config-file] [-u account-sid] [-p auth-token] [-P] [-C curl-flag] [--from number]
+           [--to number] [--minDate date] [--maxDate date] [--limit num] [--pageSize size] [--raw]
+     twils [-c config-file] [-u account-sid] [-p auth-token] [-P] [-C curl-flag] [--raw] SID
 
 DESCRIPTION
      twils retrieves Message resources from the Twilio REST API and prints their message SID's to
      standard output.
 
      Messages are returned in reverse chronological order.
+
+     In the second form, the SID of one specific message is given.
 
 OPTIONS
      -c      Specify the configuration file.
@@ -33,9 +35,11 @@ OPTIONS
 
      --minDate
              Restrict to messages sent on or after the specified date, which must be in the form
+             YYYY-MM-DD.
 
      --maxDate
              Restrict to messages sent on or before the specified date, which must be in the form
+             YYYY-MM-DD.
 
      --limit
              Return at most num results.
