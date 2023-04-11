@@ -35,11 +35,11 @@ OPTIONS
 
      --minDate
              Restrict to messages sent on or after the specified date, which must be in the form
-             YYYY-MM-DD.
+             YYYY-MM-DD or YYYY-MM-DDTHH:MM:SSZ.
 
      --maxDate
              Restrict to messages sent on or before the specified date, which must be in the form
-             YYYY-MM-DD.
+             YYYY-MM-DD or YYYY-MM-DDTHH:MM:SSZ.
 
      --limit
              Return at most num results.

@@ -41,8 +41,8 @@ OPTIONS
 
      -f      Read the message content from the specified file instead of standard input.
 
-     -m      Send an MMS message using the image found at the specified URL.  This flag may be
-             repeated to send multiple images.
+     -m      Send an MMS message using the image found at the specified URL.  This flag may be re-
+             peated to send multiple images.
 
      -p      Specify authentication token, overriding AUTH_TOKEN from the configuration file, if
              any.
